@@ -1,5 +1,4 @@
-# -
-The game portfolio of MelanFatty 
+# The game portfolio of MelanFatty 
 
 1.一色：一笔画类三消游戏，连出更长的线获得更好的分数。网址：[https://github.com/Tincomon/Yise](https://github.com/Tincomon/Yise)
 
